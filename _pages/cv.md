@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "CV"
+title: "My academic journey"
 permalink: /cv/
 author_profile: true
 redirect_from:
@@ -11,16 +11,16 @@ redirect_from:
 
 
 Education
-======
+------
 * Ph.D in Animal Ecophysiology, Strasbourg University (France), 2025
 * M.S. in Biosciences, Ecole Normale Supérieure de Lyon (France), 2021
 * B.S. in Biosciences, Ecole Normale Supérieure de Lyon (France), 2019
 * Prep school, Henri Poincaré Highschool (France), 2016-18
 
-
+&nbsp;
 
 Work experience
-======
+------
 * 2026 - 2028: Postdoctoral researcher
   * Ghent University, Biology Department, EcoBird Team - Belgium
   * Project: Key aspects of cognition, Individual variability, and NaviGation in penguins (KINGs)
@@ -46,10 +46,18 @@ Work experience
   * Analysis of biologging data (foraging behavior) of chinstrap penguin from the Antarctic Peninsula.
   * Supervisor: Andrew Lowther
 
+&nbsp;
 
-  
+Service and leadership
+------
+* Polar Program #119 EcoEnergy co-PI
+* Association for Early Career Polar Scientists (APECS): office member since 2026
+* Comité National Français pour le Recherche Arctique et Antarctique (CNFRAA): member since 2021
+
+&nbsp;
+
 Skills
-======
+------
 * Breeding and population data analysis
 * Oceanographic data processing and analysis
 * Habitat selection
@@ -64,10 +72,3 @@ Skills
   * Hormone assays
   * Blood cell counts
 
-
-
-Service and leadership
-======
-* Polar Program #119 EcoEnergy co-PI
-* Association for Early Career Polar Scientists (APECS): office member since 2026
-* Comité National Français pour le Recherche Arctique et Antarctique (CNFRAA): member since 2021
