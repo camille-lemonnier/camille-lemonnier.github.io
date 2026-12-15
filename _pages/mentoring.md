@@ -9,9 +9,10 @@ author_profile: true
 
 Mentoring students is one of the perks of being a researcher! Getting to train the next generation of researchers, developping new ideas and projects is what makes research so interesting.  
 I try to publish opportunities as they arrive.  
-**Be proactive!** You have an **idea**? You are thinking about a **grant**? Do not hesitate to [contact me]<clemonnieracad@gmail.com> and we can discuss project and funding oppotunities.  
+**Be proactive!** You have an **idea**? You are thinking about a **grant**? Do not hesitate to [contact me](mailto:clemonnieracad@gmail.com) and we can discuss project and funding oppotunities.  
 
-
+&nbsp;
+&nbsp;
 
 Mentoring experiences
 ======
@@ -24,6 +25,8 @@ Bachelor students
   - Project: Using camera trap and acceleration data to extract penguin departure from nest prior to foraging trips
 * 2027 : Lukas Lavens - Ghent University
   - Project: Sexual differences in foraging strategies in the king penguin: effects on breeding success
+ 
+&nbsp;
 
 Master students
 ------
