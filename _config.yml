@@ -23,7 +23,7 @@ repository               : "camille-lemonnier/camille-lemonnier.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "PP_CamilleL.jpeg"
+  avatar           : "PP_profile.jpeg"
   name             : "Lemonnier Camille (PhD)"
   pronouns         : # example: "she/her"  
   bio              : "Behavioral ecologist, postdoctoral researcher"
