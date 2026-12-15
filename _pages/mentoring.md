@@ -5,7 +5,8 @@ permalink: /mentoring/
 author_profile: true
 ---
 
-{% include base_path %}
+{% include base_path %}  
+
 Mentoring students is one of the perks of being a researcher! Getting to train the next generation of researcher, developping new ideas is what makes research so interesting.  
 I try to publish opportunities as they arrive.  
 **Be proactive!** You have an **idea**? You are thinking about a **grant**? Do not hesitate to [contact me](clemonnieracad@gmail.com) and we can discuss project and funding oppotunities.  
