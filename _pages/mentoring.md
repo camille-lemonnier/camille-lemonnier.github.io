@@ -3,8 +3,6 @@ layout: archive
 title: "Mentoring"
 permalink: /mentoring/
 author_profile: true
-redirect_from:
-  - /
 ---
 
 {% include base_path %}
