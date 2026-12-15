@@ -9,12 +9,14 @@ redirect_from:
 
 {% include base_path %}
 
+
 Education
 ======
 * Ph.D in Animal Ecophysiology, Strasbourg University (France), 2025
 * M.S. in Biosciences, Ecole Normale Supérieure de Lyon (France), 2021
 * B.S. in Biosciences, Ecole Normale Supérieure de Lyon (France), 2019
 * Prep school, Henri Poincaré Highschool (France), 2016-18
+
 
 
 Work experience
@@ -44,6 +46,7 @@ Work experience
   * Analysis of biologging data (foraging behavior) of chinstrap penguin from the Antarctic Peninsula.
   * Supervisor: Andrew Lowther
 
+
   
 Skills
 ======
@@ -60,6 +63,7 @@ Skills
   * Oxidative stress assessment
   * Hormone assays
   * Blood cell counts
+
 
 
 Service and leadership
