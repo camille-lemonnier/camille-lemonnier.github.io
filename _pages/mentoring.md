@@ -1,7 +1,7 @@
 ---
 layout: archive
 title: "Mentoring"
-permalink: /emntoring/
+permalink: /mentoring/
 author_profile: true
 redirect_from:
   - /
