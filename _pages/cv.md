@@ -11,54 +11,59 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* Ph.D in Animal Ecophysiology, Strasbourg University (France), 2025
+* M.S. in Biosciences, Ecole Normale Supérieure de Lyon (France), 2021
+* B.S. in Biosciences, Ecole Normale Supérieure de Lyon (France), 2019
+* Prep school, Henri Poincaré Highschool (France), 2016-18
+
 
 Work experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* 2026 - 2028: Postdoctoral researcher
+  * Ghent University, Biology Department, EcoBird Team - Belgium
+  * Project: Key aspects of cognition, Individual variability, and NaviGation in penguins (KINGs)
+  * Supervisors: Frederick Verbruggen, Luc Lens
 
-* Fall 2015: Research Assistant
-  * GitHub University
+* 2022 - 2025: PhD Student
+  * Strasbourg University, Institut Pluridisciplinaire Huber Curien - France
   * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+  * Supervisors: Vincent A Viblanc, Charles-André Bost
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
+* 2021 - 2022: Field Assistant & Research intern
+  * Centre d'études biologique de Chizé & Institut Pluridisciplinaire Huber Curien - France
+  * Participation in remote field campaign in the French Southern Territories. Monitoring of king penguin population. Biologging data analysis.
+  * Supervisor: Vincent A Viblanc, Charles-André Bost
+ 
+* Spring 2021: Research internship
+  * Institut Pluridisciplinaire Huber Curien - France
+  * Analysis of cross-fostering experiment data in the king penguin from Crozet.
+  * Supervisor: Vincent A Viblanc, François Criscuolo, Pierre Bize
+ 
+* Spring 2020: Research internship
+  * Norwegian Polar Institute - Norway
+  * Analysis of biologging data (foraging behavior) of chinstrap penguin from the Antarctic Peninsula.
+  * Supervisor: Andrew Lowther
+
   
 Skills
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* Breeding and population data analysis
+* Oceanographic data processing and analysis
+* Habitat selection
+* Behavioral data analysis
+  * Animal movement data (GPS, Argos, GLS)
+  * Focal scan sampling data
+  * Camera trap data
+* Field campaign management
+* Physiological samples processing and analysis
+  * Mitochondrial respiration rates
+  * Oxidative stress assessment
+  * Hormone assays
+  * Blood cell counts
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
+
 Service and leadership
 ======
-* Currently signed in to 43 different slack teams
+* Polar Program #119 EcoEnergy co-PI
+* Association for Early Career Polar Scientists (APECS): office member since 2026
+* Comité National Français pour le Recherche Arctique et Antarctique (CNFRAA): member since 2021
