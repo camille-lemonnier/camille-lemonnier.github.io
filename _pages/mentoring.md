@@ -19,12 +19,14 @@ Mentoring experiences
 
 Bachelor students
 ------
+* 2027 : Frank Gielen - Ghent University
+  - Project: Using camera trap and acceleration data to extract penguin departure from nest prior to foraging trips.
+* 2027 : Lukas Lavens - Ghent University
+  - Project: Sexual differences in foraging strategies in the king penguin: effects on breeding success.
+* 2026 : Cato Bouche - Ghent University
+  - Project: Delay in the behavioural response to an increase in swimming workload in king penguins.
 * 2023 : Leon Meyer - Strasbourg University
   - Project: Using camera trap data to study on-land behavior of breeding king penguins in Crozet.
-* 2027 : Frank Gielen - Ghent University
-  - Project: Using camera trap and acceleration data to extract penguin departure from nest prior to foraging trips
-* 2027 : Lukas Lavens - Ghent University
-  - Project: Sexual differences in foraging strategies in the king penguin: effects on breeding success
  
 &nbsp;
 
